@@ -8,6 +8,7 @@ from google.adk.tools import google_search
 
 from pathlib import Path
 import os
+import sys
 
 from dotenv import load_dotenv
 load_dotenv()
@@ -194,7 +195,7 @@ How to work:
 # 8. Create the agent
 
 root_agent = Agent(
-    model='gemini-3.8-flash',
+    model='gemini-3.5-flash-lite',
     name='universal_agent',
     description="A coding agent that edits files, runs tests and uses GitHub via MCP.",
     instruction=INSTRUCTION,

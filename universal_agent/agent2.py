@@ -21,7 +21,7 @@ folder.mkdir(exist_ok=True)
 
 
 root_agent = Agent(
-    model='gemini-3.8-flash',
+    model='gemini-3.5-flash-lite',
     name='root_agent',
     description='A helpful assistant for user questions.',
     instruction=f"""
