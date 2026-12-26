@@ -9,7 +9,7 @@ from google.adk.events import Event
 # A streaming tool: an async generator instead of a normal function
 #    - yield Event(message=...)  -> a progress update, sent to the user right away
 #    - yield a dict (only once)  -> the final result, the only thing the model sees
-# ---------------------------------------------------------------
+# --------------- ------------------------------------------------
 async def get_weather(city: str) -> AsyncGenerator[Event | dict, None]:
     """Get the current weather for a city."""
     yield Event(message="(connecting to weather service...)\n", partial=True)
